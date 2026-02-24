@@ -8,9 +8,9 @@ const router = express.Router();
 
 const getCodeLogics = (type) => {
   switch (type) {
-    case 'baru': return { prefix: 'IT', startNumber: 64700, padLength: 5 };
-    case 'renceng': return { prefix: '', startNumber: 335208, padLength: 0 };
-    case 'kiloan': return { prefix: '', startNumber: 4455, padLength: 0 };
+    case 'baru': return { prefix: 'IT', startNumber: 65700, padLength: 5 };
+    case 'renceng': return { prefix: '', startNumber: 345208, padLength: 0 };
+    case 'kiloan': return { prefix: '', startNumber: 5555, padLength: 0 };
     default: throw new Error(`Invalid code type: ${type}`);
   }
 };
